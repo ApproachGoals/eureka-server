@@ -6,8 +6,9 @@ services:
     ports:
       - "8761:8761"
     networks:
-      - microservices-network
+      - swc-shared
 
 networks:
-  microservices-network:
-    driver: bridge
+  swc-shared:
+    name: swc-shared
+    external: true
